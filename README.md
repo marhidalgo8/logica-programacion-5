@@ -1,5 +1,5 @@
-EJERCICIO DE LÓGICA DE PROGRAMACIÓN
-
+**EJERCICIO DE LÓGICA DE PROGRAMACIÓN
+**
 Crear un programa en Java que realice lo siguiente:
 
 Crear un diccionario Español-Inglés, que contenga al menos 20 palabras (con traducción).
